@@ -1,0 +1,18 @@
+{
+  "name": "Vertebral Column",
+  "source": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+  "download": "https://archive.ics.uci.edu/static/public/212/vertebral+column.zip",
+  "doi": "https://doi.org/10.24432/C5K89B",
+  "creator": "G. Barreto and A. Neto; clinical data collected by Henrique da Mota",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "file": "column_3C.dat",
+  "sha256": "fb5fc4ae49d9f2586158f3368058309364ec3153954cd2ff01fb15d739fe552f",
+  "rows": 310,
+  "numeric_features": 6,
+  "class_labels": {
+    "DH": "Disk Hernia",
+    "SL": "Spondylolisthesis",
+    "NO": "Normal"
+  }
+}
